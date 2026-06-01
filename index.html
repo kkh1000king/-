@@ -1,61 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Seven Days of Creation | Journey to the Beginning</title>
-    <meta name="description" content="An immersive visual experience of the biblical story of creation.">
+    <title>Physics Simulation Hub</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="home">
-    <nav>
-        <div class="container">
-            <a href="index.html" class="logo">Creation</a>
-            <ul class="nav-links">
-                <li><a href="day1.html">Day 1</a></li>
-                <li><a href="day2.html">Day 2</a></li>
-                <li><a href="day3.html">Day 3</a></li>
-                <li><a href="day4.html">Day 4</a></li>
-                <li><a href="day5.html">Day 5</a></li>
-                <li><a href="day6.html">Day 6</a></li>
-                <li><a href="day7.html">Day 7</a></li>
-            </ul>
-            <button id="main-audio-toggle" class="audio-toggle"><span>🔇</span> Sound Off</button>
-        </div>
-    </nav>
-
-    <header class="hero" style="background-image: url('assets/hero.png');">
-        <div class="hero-content">
-            <h1>In the Beginning</h1>
-            <p>Experience the magnificent journey of how the world was spoken into existence.</p>
-            <a href="day1.html" class="audio-toggle" style="margin-top: 2rem; display: inline-block; text-decoration: none;">Begin the Journey</a>
-        </div>
+<body>
+    <header>
+        <h1>Physics Simulations</h1>
+        <p>인터랙티브 물리 시뮬레이션 모음 (총 10개 프로젝트 예정)</p>
     </header>
 
-    <main class="container">
-        <section class="day-section reveal">
-            <div class="day-grid">
-                <div class="day-text">
-                    <h2>The Seven Days</h2>
-                    <p>Genesis tells the story of God's creative power, transforming the void into a vibrant paradise over seven distinct days. Each day brought forth a new layer of beauty and life.</p>
-                </div>
-                <div class="day-image-container">
-                    <img src="assets/day7.png" alt="Overview of Creation" class="day-image">
-                </div>
-            </div>
-        </section>
+    <main class="grid-container">
+        <a href="sim1_projectile/index.html" class="card active">
+            <div class="thumbnail">🚀</div>
+            <h3>1. 포물선 운동 (Projectile Motion)</h3>
+            <p>초기 속도와 각도에 따른 물체의 포물선 궤적을 관찰합니다.</p>
+        </a>
+
+        <a href="sim2_pendulum/index.html" class="card active">
+            <div class="thumbnail">⏳</div>
+            <h3>2. 단진자 운동 (Simple Pendulum)</h3>
+            <p>줄의 길이와 중력에 따른 진자의 주기 운동을 확인합니다.</p>
+        </a>
+
+        <div class="card placeholder"><h3>3. 준비 중 (Coming Soon)</h3></div>
+        <div class="card placeholder"><h3>4. 준비 중 (Coming Soon)</h3></div>
+        <div class="card placeholder"><h3>5. 준비 중 (Coming Soon)</h3></div>
+        <div class="card placeholder"><h3>6. 준비 중 (Coming Soon)</h3></div>
+        <div class="card placeholder"><h3>7. 준비 중 (Coming Soon)</h3></div>
+        <div class="card placeholder"><h3>8. 준비 중 (Coming Soon)</h3></div>
+        <div class="card placeholder"><h3>9. 준비 중 (Coming Soon)</h3></div>
+        <div class="card placeholder"><h3>10. 준비 중 (Coming Soon)</h3></div>
     </main>
-
-    <div class="timeline">
-        <a href="day1.html" class="timeline-dot" data-day="Day 1"></a>
-        <a href="day2.html" class="timeline-dot" data-day="Day 2"></a>
-        <a href="day3.html" class="timeline-dot" data-day="Day 3"></a>
-        <a href="day4.html" class="timeline-dot" data-day="Day 4"></a>
-        <a href="day5.html" class="timeline-dot" data-day="Day 5"></a>
-        <a href="day6.html" class="timeline-dot" data-day="Day 6"></a>
-        <a href="day7.html" class="timeline-dot" data-day="Day 7"></a>
-    </div>
-
-    <script src="script.js"></script>
 </body>
 </html>
